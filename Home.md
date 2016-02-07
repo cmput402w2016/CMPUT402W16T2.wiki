@@ -13,7 +13,7 @@
 1.  [Test Cases](testing)
 
 ### Releases
-1. [Release Planning]
+1. [Release Planning](gantt)
 
 ### Documentation
 1. [Glossary](glossary)
