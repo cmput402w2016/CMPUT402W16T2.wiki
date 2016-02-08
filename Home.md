@@ -6,7 +6,7 @@
 
 ### Design
 1. [Requirements Specification](design/reqirements)
-2. [User Interface Mockups and Storyboard](design/ui)
+2. [User Interface Mockups and Storyboard](design#component-diagram)
 3. [Object Oriented Analysis](design/ooa)
 
 ### Testing
