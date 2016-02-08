@@ -1,14 +1,15 @@
 #Requirements Specification
 
-## Use Cases
-### Use Case 1 with Command Line Interface
+## Use Cases:
+
+### 1- Run With Command Line Interface
 1. User specifies video file of traffic camera footage
 2. System captures the number of vehicles currently in view of the camera.
 3. System posts the data to the server set up by Team 1 which will input the data to their database.
 4. System writes the posted data and a success flag to a local log file
 5. System repeats steps 2-5 every 10 seconds until the video reaches the end of the file or the user terminates the program
 
-### Use Case 2 with Graphic User Interface
+### 2- Run With Graphic User Interface
 1. User clicks icon to select video file
 2. User chooses video file stored locally on computer
 3. User clicks "Analyze" button
