@@ -24,3 +24,6 @@
 In addition to these required specifications, the following are additional features that would like to be implemented if time allows.
 * In addition to volume, calculate and report average velocity of the vehicles over the 5 second period
 * Analyze video from a live RTP feed instead of a locally stored file.
+
+## Component Diagram
+![](https://raw.githubusercontent.com/cmput402w2016/CMPUT402W16T2/master/doc/ComponentDiagram.png)
