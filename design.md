@@ -25,5 +25,13 @@ In addition to these required specifications, the following are additional featu
 * In addition to volume, calculate and report average velocity of the vehicles over the 5 second period
 * Analyze video from a live RTP feed instead of a locally stored file.
 
+##Mockup
+### Running From Command Line
+![](https://raw.githubusercontent.com/cmput402w2016/CMPUT402W16T2/master/doc/CLI.png)
+### Running From GUI
+![](https://raw.githubusercontent.com/cmput402w2016/CMPUT402W16T2/master/doc/mockup_setup.png)
+![](https://raw.githubusercontent.com/cmput402w2016/CMPUT402W16T2/master/doc/mockup_file_selection.png)
+![](https://raw.githubusercontent.com/cmput402w2016/CMPUT402W16T2/master/doc/mockup_live.png)
+
 ## Component Diagram
 ![](https://raw.githubusercontent.com/cmput402w2016/CMPUT402W16T2/master/doc/ComponentDiagram.png)
