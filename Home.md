@@ -5,7 +5,7 @@
 2. [Meeting Minutes](MeetingMinutes)
 
 ### Design
-1. [Requirements Specification](reqirements)
+1. [Requirements Specification](requirements)
 2. [User Interface Mockups and Storyboard](design#component-diagram)
 3. [Object Oriented Analysis](ooa)
 
