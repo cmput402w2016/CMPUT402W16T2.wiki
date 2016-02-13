@@ -1,0 +1,7 @@
+_Subject to change as the program evolves_
+
++ **subtracted image**: a frame from the video that has had the moving pixels isolated
++ **cluster**: a selection of continuous pixels from the subtracted image that may contain 0 or more vehicles in it
++ **noise cluster**: a set of pixels in the subtracted image that are found to not contain a vehicle
++ **vehicle**: a bounding box surrounding a subset of a cluster that is found by the analyzer function to look like a motor vehicle in traffic
++ **vehicle list**: a set of bounding boxes that surround the vehicles detectable in the frame
