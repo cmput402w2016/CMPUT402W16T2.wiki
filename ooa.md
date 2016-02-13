@@ -3,10 +3,9 @@
 ## Objects
 * Vehicle
     + location (bounding box)
-    + past locations (array of bounding boxes)
+    + past locations (array of 3 previous bounding boxes)
 
 * Environment
-    + current vehicles
     + time of day
     + traffic camera location
 
