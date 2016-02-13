@@ -1,13 +1,6 @@
 # Object Oriented Analysis
 
-## Objects
-* Vehicle
-    + location (bounding box)
-    + past locations (array of 3 previous bounding boxes)
 
-* Environment
-    + time of day
-    + traffic camera location
 
 ## Program
 The functionality of the program is fundamentally a two part algorithm. Part 1 consists of the parsing of the video content, Part 2 consists of posting it to the cloudbera server from Team 1.
