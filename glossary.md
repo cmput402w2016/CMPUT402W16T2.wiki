@@ -1,7 +1,7 @@
 _Subject to change as the program evolves_
 
 
-+ **blob**: a section of continuous pixels as found by opencv using a blob filter. Will be counted as one vehicle by the program.
++ **blob**: a section of continuous pixels as found by opencv using a blob filter. Will be counted as one vehicle by the program. Represented by a keypoint.
 + **cluster**: a selection of continuous pixels from the subtracted image that may contain 0 or more vehicles in it
 + **image**: an opencv image that is able to be manipulated by the opencv library of functions
 + **keypoint**: opencv object used to define a blob. Each blob is defined by a keypoint
