@@ -3,6 +3,7 @@ _Subject to change as the program evolves_
 
 + **blob**: a section of continuous pixels as found by opencv using a blob filter. Will be counted as one vehicle by the program.
 + **cluster**: a selection of continuous pixels from the subtracted image that may contain 0 or more vehicles in it
++ **image**: an opencv image that is able to be manipulated by the opencv library of functions
 + **keypoint**: opencv object used to define a blob. Each blob is defined by a keypoint
 + **log file**: a set of packets
 + **log controller**: a class that manages writing to the log file, and posting it to Team 1's cloudera server every minute
