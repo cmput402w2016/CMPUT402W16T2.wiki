@@ -1,9 +1,12 @@
 _Subject to change as the program evolves_
 
-+ **subtracted image**: a frame from the video that has had the moving pixels isolated
+
++ **blob**: a section of continuous pixels as found by opencv using a blob filter. Will be counted as one vehicle by the program.
 + **cluster**: a selection of continuous pixels from the subtracted image that may contain 0 or more vehicles in it
-+ **noise cluster**: a set of pixels in the subtracted image that are found to not contain a vehicle
-+ **vehicle**: a bounding box surrounding a subset of a cluster that is found by the analyzer function to look like a motor vehicle in traffic
-+ **vehicle list**: a set of bounding boxes that surround the vehicles detectable in the frame
-+ **packet**: output as a string to the specifications outlined by Team 1 that compose the Log File
-+ **log file**: a set of written packets to a text file that can write itself to a local text document or to Team 1's cloudbera server
++ **log file**: a set of packets that is written to a local text document and to Team 1's cloudera server
++ **noise**: the pixels that are shown in the subtracted image which do not represent a moving vehicle
++ **packet**: a JSON object that represents a vehicle count and a date/time stamp
++ **vehicle**: coordinates of a bounding box that tightly surround a blob. Can be drawn on top of a frame.
++ **frame**: a single image from the traffic camera video opened as an opencv object and can be manipulated and drawn on.
++ **vehicle list**: a set of bounding boxes that surround the vehicles detectable in the frame. The cardinality of this list is the equal to the reported vehicle count in a packet.
++ **subtracted image**: a frame from the video that has had the moving pixels isolated. May contain noise.
