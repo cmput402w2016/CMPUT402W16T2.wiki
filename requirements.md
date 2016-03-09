@@ -7,11 +7,13 @@
 2. System captures the number of vehicles currently in the frame
 3. System repeats over 10 seconds
 4. System averages the vehicle counts over the 10 seconds
-5. System posts the packet, and any of the most recent 3 packets that failed, to the server set up by Team 1 
+5. System posts the packet, and any of the packet, along with the any failed of the other 5 most recent packets, to the server set up by Team 1 
 6. System writes the posted data with success flag 1 to a local log file 
 7. System repeats steps 2-7 until terminated, or end of file is reached.
 
-6.1 Packet fails to send, written to log with -1 success flag
+4.1 0 detected cars must still reported, as no traffic is still useful data
+6.1 Packet fails to send, written to log with -1 flag indicating fail
+
 
 ### 2- Run With Graphic User Interface
 1. User clicks icon to select video file
@@ -32,3 +34,4 @@
 In addition to these required specifications, the following are additional features that would like to be implemented if time allows.
 * In addition to volume, calculate and report average velocity of the vehicles over the 5 second period
 * Analyze video from a live RTP feed instead of a locally stored file.
+* By end of Sprint 2, we have no live feed data available. OpenCV offers cross platform support for .mp4 files which are being used for the sample data. 
