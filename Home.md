@@ -15,5 +15,8 @@
 ### Releases
 1. [Release Planning](release)
 
+### Sonar Analysis Report
+[Report PDF](https://github.com/cmput402w2016/CMPUT402W16T2/blob/master/.sonar/ualberta.cmput402-team2.pdf) 
+
 ### Documentation
 1. [Glossary](glossary)
