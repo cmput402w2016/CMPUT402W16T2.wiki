@@ -14,7 +14,6 @@ Part 2 Requirements:
 
 Part 3 Requirements:
 * Process a live traffic camera video file
-* Capture 10 second intervals instead of every frame
 * Capture the average velocity of the moving vehicles over the time interval
 * Write packet from the log file to Team 1's server
 * Write a return code to the local log file of return codes for each packet
