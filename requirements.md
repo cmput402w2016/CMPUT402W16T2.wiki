@@ -23,7 +23,7 @@
     The packet is written to the logfile with a -1 flag indicating fail so it will attempt to be rewritten 5 more times
 
 
-### 2- Run With Graphic User Interface
+2- Run With Graphic User Interface
 DEPRECATED IN SPRINT 3.
 1. User runs main.py with no arguments
 2. System displays tkinter window
@@ -47,3 +47,4 @@ In addition to these required specifications, the following are additional featu
 * In addition to volume, calculate and report average velocity of the vehicles over the interval
 * Analyze video from a live RTP feed instead or a locally stored file.
 * By end of Sprint 2, we have no live feed data available. OpenCV offers cross platform support for .mp4 files which are being used for the sample data. 
+***
