@@ -16,7 +16,7 @@
 1. [Release Planning](release)
 
 ### Sonar Analysis Report
- * Sprint 2: [Report PDF](https://github.com/cmput402w2016/CMPUT402W16T2/blob/master/.sonar/ualberta.cmput402-team2.pdf) 
+ * Sprint 2: [Report PDF](https://github.com/cmput402w2016/CMPUT402W16T2/blob/master/.sonar/sonar_report_1.pdf) 
  * Sprint 4: [Report PDF](https://github.com/cmput402w2016/CMPUT402W16T2/blob/master/.sonar/sonar_report_2.pdf)
 
 ### Documentation
