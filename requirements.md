@@ -21,30 +21,3 @@
     The log records 0 vehicles and posts it as before; no traffic is still useful data
 6.1 Packet fails to send
     The packet is written to the logfile with a -1 flag indicating fail so it will attempt to be rewritten 5 more times
-
-
-2- Run With Graphic User Interface
-DEPRECATED IN SPRINT 3.
-1. User runs main.py with no arguments
-2. System displays tkinter window
-1. User clicks File>Open to select video file
-4. System shows a file explorer window
-2. User chooses video file stored locally on computer
-3. System displays path to the file the user selected
-3. User clicks "Play" button
-4. System runs the video in the upper left region of the window
-7. System records counts of vehicles over every Interval
-8. After the interval the system averages the vehicle counts over the number of frames
-9. System posts the packet, and any of the most recent 5 packets that failed, to the server set up by Team 1 
-10. System writes the posted data with success flag 1 to a local log file
-11. System repeats steps 6-10 until the video is stopped or reaches the end of the file.
-
-11.1 User presses Stop Button
-     Video runs the remaining interval and then pauses the video until pressed again, upon which the procedure resumes from the paused location
-
-##Optional specifications
-In addition to these required specifications, the following are additional features that would like to be implemented if time allows.
-* In addition to volume, calculate and report average velocity of the vehicles over the interval
-* Analyze video from a live RTP feed instead or a locally stored file.
-* By end of Sprint 2, we have no live feed data available. OpenCV offers cross platform support for .mp4 files which are being used for the sample data. 
-***
