@@ -10,6 +10,7 @@ _Subject to change as the program evolves_
 + **packet**: a JSON object that represents traffic over a 10 second period. Contains the timestamp of the last frame, and the average vehicle count over all the frames in that 10 second period. Internally processed as a python dictionary but written to a file and Team 1's server as a json object
 + **server data**: a dictionary containing all the required information to establish a secure connection to Team 1's server
 + **subtracted image**: a frame from the video that has had the moving pixels isolated. May contain noise.
++ **trajectory**: the angle a vehicle is moving in. The trajectory is calculated by using two sets of keypoints and calculating the angle of the line between them.
 + **vehicle**: A blob that can be identified by a single keypoint.
 + **frame**: a single image from the traffic camera video opened as an opencv Image object
 + **video**: an opened video file using opencv VideoCapture.
