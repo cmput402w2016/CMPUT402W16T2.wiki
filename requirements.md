@@ -15,9 +15,12 @@
 
 3.1 No keypoints stored
     The system does not compute an angle for the vehicle. All keypoints that cannot be sorted are evenly distrubuted among the possible groups so that the overall volume remains the same, even though the final counts are not perfectly true representations, overall, the general weights are accurate.
+
 3.2 No keypoint can be found nearby
     A minimum distance threshold ensures angles are only computed between related points. If no such point exists, it is just logged as a keypoint for the next iteration.
+
 4.1 No cars are detected
     The log records 0 vehicles and posts it as before; no traffic is still useful data
+
 6.1 Packet fails to send
     The packet is written to the logfile with a -1 flag indicating fail so it will attempt to be rewritten 5 more times
